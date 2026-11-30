@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeC Tech Tips — Legal &amp; App Information</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2.5rem 1.25rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    header { margin-bottom: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; }
+    h1 { font-size: 1.85rem; margin-bottom: 0.4rem; }
+    p { color: var(--muted); margin-bottom: 1rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer nav { display: flex; gap: 1.5rem; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>CodeC Tech Tips</h1>
+      <p>Educational programming &amp; computing quiz content and media workflow tools.</p>
+    </header>
+
+    <section class="card">
+      <h2>About This Service</h2>
+      <p>
+        CodeC Tech Tips creates short educational technology and computer science quizzes and prepares
+        video draft assets for creators to review and publish on supported platforms such as TikTok and Telegram.
+      </p>
+      <div class="links">
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Contact: <a href="mailto:contact@codectechtips.example">contact@codectechtips.example</a></p>
+      <nav aria-label="Legal links">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
